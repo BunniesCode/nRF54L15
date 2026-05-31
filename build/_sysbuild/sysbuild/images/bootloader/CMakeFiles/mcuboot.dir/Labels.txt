@@ -1,0 +1,13 @@
+# Target labels
+ mcuboot
+# Source files and their labels
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/CMakeFiles/mcuboot
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/CMakeFiles/mcuboot.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/CMakeFiles/mcuboot-complete.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-build.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-configure.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-download.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-install.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-mkdir.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-patch.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/bootloader/mcuboot-prefix/src/mcuboot-stamp/mcuboot-update.rule

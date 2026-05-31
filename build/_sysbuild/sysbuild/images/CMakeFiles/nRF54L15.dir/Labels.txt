@@ -1,0 +1,13 @@
+# Target labels
+ nRF54L15
+# Source files and their labels
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54L15
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54L15.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/CMakeFiles/nRF54L15-complete.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-build.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-configure.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-download.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-install.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-mkdir.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-patch.rule
+/Users/bangmunsayongja/Desktop/nRF54L15/build/_sysbuild/sysbuild/images/nRF54L15-prefix/src/nRF54L15-stamp/nRF54L15-update.rule

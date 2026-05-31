@@ -1,0 +1,18 @@
+{
+  "toolchainPath": "/opt/nordic/ncs/toolchains/322ac893fe",
+  "sdkPath": "/opt/nordic/ncs/v3.2.0",
+  "board": "nrf54l15/nrf54l15/cpuapp",
+  "boardDir": "/Users/bangmunsayongja/Desktop/nRF54L15/boards/NAEUM/nrf54l15",
+  "boardDirs": [
+    "/Users/bangmunsayongja/Desktop/nRF54L15/boards/NAEUM/nrf54l15"
+  ],
+  "optimizations": "none",
+  "cmakeArgs": [],
+  "confFiles": [],
+  "buildDirectory": "build",
+  "kconfigFragments": [],
+  "snippets": [],
+  "dtcOverlays": [],
+  "extraDtcOverlays": [],
+  "boardRoot": "/Users/bangmunsayongja/Desktop/nRF54L15"
+}

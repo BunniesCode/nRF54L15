@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "/Users/bangmunsayongja/Desktop/nRF54L15/boards/NAEUM/nrf54l15/Kconfig.sysbuild"

@@ -1,0 +1,20 @@
+{
+    "format-version": 1,
+    "time": 1780229129,
+    "files": [
+        {
+            "type": "application",
+            "board": "nrf54l15",
+            "soc": "nrf54l15",
+            "load_address": 59392,
+            "image_index": "0",
+            "slot_index_primary": "1",
+            "slot_index_secondary": "2",
+            "version_MCUBOOT": "1.0.0+0",
+            "size": 143068,
+            "file": "nRF54L15.signed.bin",
+            "modtime": 1780229128
+        }
+    ],
+    "name": "nRF54L15"
+}

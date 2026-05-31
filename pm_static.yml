@@ -1,0 +1,59 @@
+mcuboot:
+  address: 0x0
+  size: 0xd800
+  placement:
+    before:
+      - mcuboot_primary
+    align:
+      end: 0x1000
+  region: flash_primary
+
+mcuboot_padding:
+  address: 0xd800
+  size: 0x800
+  region: flash_primary
+
+mcuboot_pad:
+  address: 0xe000
+  size: 0x800
+  placement:
+    before:
+      - mcuboot_primary_app
+    align:
+      start: 0x1000
+  region: flash_primary
+
+mcuboot_primary:
+  address: 0xe000
+  size: 0x80000
+  span:
+    - mcuboot_pad
+    - app
+  region: flash_primary
+
+mcuboot_secondary:
+  address: 0x8e000
+  size: 0x80000
+  share_size:
+    - mcuboot_primary
+  placement:
+    after:
+      - mcuboot_primary
+    align:
+      start: 0x1000
+  region: flash_primary
+
+secondary_padding:
+  address: 0x10e000
+  size: 0x1000
+  region: flash_primary
+
+settings_storage:
+  address: 0x10f000
+  size: 0x2000
+  region: flash_primary
+
+data_storage:
+  address: 0x111000
+  size: 0x54000
+  region: flash_primary

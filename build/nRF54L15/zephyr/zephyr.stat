@@ -1,0 +1,91 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0x1d2d9
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          2636028 (bytes into file)
+  Flags:                             0x5000200, Version5 EABI, soft-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         6
+  Size of section headers:           40 (bytes)
+  Number of section headers:         45
+  Section header string table index: 44
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] rom_start         PROGBITS        0000e800 000100 00047c 00  AX  0   0  4
+  [ 2] text              PROGBITS        0000ec80 000580 01f8b8 00  AX  0   0  8
+  [ 3] .ARM.exidx        ARM_EXIDX       0002e538 01fe38 000008 00  AL  2   0  4
+  [ 4] initlevel         PROGBITS        0002e540 01fe40 0000c0 00   A  0   0  4
+  [ 5] device_area       PROGBITS        0002e600 01ff00 000100 00   A  0   0  4
+  [ 6] sw_isr_table      PROGBITS        0002e700 020000 000878 00   A  0   0  4
+  [ 7] entropy_driv[...] PROGBITS        0002ef78 020878 000008 00   A  0   0  4
+  [ 8] flash_driver[...] PROGBITS        0002ef80 020880 000018 00   A  0   0  4
+  [ 9] gpio_driver_[...] PROGBITS        0002ef98 020898 000024 00   A  0   0  4
+  [10] i2c_driver_a[...] PROGBITS        0002efbc 0208bc 000018 00   A  0   0  4
+  [11] clock_contro[...] PROGBITS        0002efd4 0208d4 00001c 00   A  0   0  4
+  [12] bt_l2cap_fix[...] PROGBITS        0002eff0 0208f0 000018 00   A  0   0  4
+  [13] bt_conn_cb_area   PROGBITS        0002f008 020908 000018 00   A  0   0  4
+  [14] bt_gatt_serv[...] PROGBITS        0002f020 020920 000018 00   A  0   0  4
+  [15] zephyr_dbg_info   PROGBITS        0002f038 020938 000044 00   A  0   0  4
+  [16] mcumgr_handl[...] PROGBITS        0002f07c 02097c 00000c 00  WA  0   0  4
+  [17] tbss              NOBITS          0002f088 020988 000004 00 WAT  0   0  4
+  [18] rodata            PROGBITS        0002f090 020990 00128c 00   A  0   0 16
+  [19] NRF_KMU_RESE[...] NOBITS          20000000 022710 000040 00  WA  0   0  1
+  [20] .ramfunc          PROGBITS        20000040 022710 000000 00   W  0   0  1
+  [21] datas             PROGBITS        20000040 021c20 000840 00  WA  0   0  8
+  [22] device_states     PROGBITS        20000880 022460 000010 00  WA  0   0  1
+  [23] k_mem_slab_area   PROGBITS        20000890 022470 000054 00  WA  0   0  4
+  [24] k_mutex_area      PROGBITS        200008e4 0224c4 0000a0 00  WA  0   0  4
+  [25] k_sem_area        PROGBITS        20000984 022564 000018 00  WA  0   0  4
+  [26] k_event_area      PROGBITS        2000099c 02257c 000018 00  WA  0   0  4
+  [27] k_fifo_area       PROGBITS        200009b4 022594 000018 00  WA  0   0  4
+  [28] net_buf_pool_area PROGBITS        200009cc 0225ac 000160 00  WA  0   0  4
+  [29] .comment          PROGBITS        00000000 022710 000020 01  MS  0   0  1
+  [30] .debug_aranges    PROGBITS        00000000 022730 0047e0 00      0   0  8
+  [31] .debug_info       PROGBITS        00000000 026f10 0ed526 00      0   0  1
+  [32] .debug_abbrev     PROGBITS        00000000 114436 022631 00      0   0  1
+  [33] .debug_line       PROGBITS        00000000 136a67 067655 00      0   0  1
+  [34] .debug_frame      PROGBITS        00000000 19e0bc 00c51c 00      0   0  4
+  [35] .debug_str        PROGBITS        00000000 1aa5d8 0291cf 01  MS  0   0  1
+  [36] .debug_loc        PROGBITS        00000000 1d37a7 06e5e2 00      0   0  1
+  [37] .debug_ranges     PROGBITS        00000000 241d90 00ee98 00      0   0  8
+  [38] .ARM.attributes   ARM_ATTRIBUTES  00000000 250c28 000038 00      0   0  1
+  [39] .last_section     PROGBITS        00030e08 02270c 000004 00  WA  0   0  4
+  [40] bss               NOBITS          20000b30 022710 00354a 00  WA  0   0  8
+  [41] noinit            NOBITS          20004080 022710 007b30 00  WA  0   0  8
+  [42] .symtab           SYMTAB          00000000 250c60 01b2d0 10     43 4427  4
+  [43] .strtab           STRTAB          00000000 26bf30 017766 00      0   0  1
+  [44] .shstrtab         STRTAB          00000000 283696 000264 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  EXIDX          0x01fe38 0x0002e538 0x0002e538 0x00008 0x00008 R   0x4
+  LOAD           0x000100 0x0000e800 0x0000e800 0x21b1c 0x21b1c RWE 0x10
+  LOAD           0x021c20 0x20000040 0x0003031c 0x00aec 0x00aec RW  0x8
+  LOAD           0x02270c 0x00030e08 0x00030e08 0x00004 0x00004 RW  0x4
+  LOAD           0x000000 0x20000000 0x20000000 0x00000 0x0bbb0 RW  0x8
+  TLS            0x020988 0x0002f088 0x0002f088 0x00000 0x00004 R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.exidx 
+   01     rom_start text .ARM.exidx initlevel device_area sw_isr_table entropy_driver_api_area flash_driver_api_area gpio_driver_api_area i2c_driver_api_area clock_control_driver_api_area bt_l2cap_fixed_chan_area bt_conn_cb_area bt_gatt_service_static_area zephyr_dbg_info mcumgr_handler_area rodata 
+   02     datas device_states k_mem_slab_area k_mutex_area k_sem_area k_event_area k_fifo_area net_buf_pool_area 
+   03     .last_section 
+   04     NRF_KMU_RESERVED_PUSH_SECTION bss noinit 
+   05     tbss 
